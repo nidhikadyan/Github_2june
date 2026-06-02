@@ -49,5 +49,14 @@ tables :
 | Row 1    | Data     | More     |
 | Row 2    | Data     | More     |
 
+# LaTeX
+$x = \frac{-b \\pm \sqrt{b^2 - 4ac}}{2a}$
 
+## Mermaid
 
+```mermaid 
+pie title NETFLIX
+    "abcdef":78
+    "ghjk":22
+
+```
